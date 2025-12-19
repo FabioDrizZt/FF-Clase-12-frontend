@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>gridLayoutIt</title>
+  <style>
+    body {
+      margin: 0;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: 1fr 0.6fr 1.4fr 1fr 1fr 1fr;
+      grid-template-rows: 0.5fr 1.5fr 1fr 1.3fr 0.7fr;
+      gap: 0px 0px;
+      grid-auto-flow: row;
+      height: 100vh;
+      grid-template-areas:
+        "Header Header Header Header Header Header"
+        "Aside Aside Main Main Main Ads"
+        "Aside Aside Main Main Main Ads"
+        "Aside Aside Main Main Main Ads"
+        "Footer Footer Footer Footer Footer Footer";
+    }
+
+    .Header {
+      background: blue;
+      grid-area: Header;
+    }
+
+    .Aside {
+      background: red;
+      grid-area: Aside;
+    }
+
+    .Main {
+      background: green;
+      grid-area: Main;
+    }
+
+    .Ads {
+      background: deeppink;
+      grid-area: Ads;
+    }
+
+    .Footer {
+      background: deepskyblue;
+      grid-area: Footer;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="Header">Header</div>
+    <div class="Aside">Aside</div>
+    <div class="Main">Main</div>
+    <div class="Ads">Ads</div>
+    <div class="Footer">Footer</div>
+  </div>
+</body>
+
+</html>

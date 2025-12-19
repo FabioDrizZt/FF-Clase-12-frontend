@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>grid-template-area</title>
+  <style>
+    .container {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      grid-template-rows: repeat(3, 100px);
+      grid-template-areas:
+        'Header Header Header Header Header'
+        'Aside Main Main Main Ads'
+        'Aside Main Main Main Ads'
+        'Footer Footer Footer Footer Footer';
+      height: 100vh;
+    }
+
+    .box1 {
+      background-color: deepskyblue;
+      grid-area: Header;
+    }
+
+    .box2 {
+      background-color: deeppink;
+      grid-area: Aside;
+    }
+
+    .box3 {
+      background-color: green;
+      grid-area: Main;
+    }
+
+    .box4 {
+      background-color: red;
+      grid-area: Footer;
+    }
+
+    .box5 {
+      background-color: blue;
+      color: #eee;
+      grid-area: Ads;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="box box1">Header</div>
+    <div class="box box2">Aside</div>
+    <div class="box box3">Main</div>
+    <div class="box box4">Footer</div>
+    <div class="box box5">Google Ads</div>
+  </div>
+</body>
+
+</html>
